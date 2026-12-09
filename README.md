@@ -90,11 +90,12 @@ e.g. `8 00 * * 1,3`
 
 Just as TYPO3 Core, this is an extension for TYPO3 and also licensed under GPL2+.
 
----
+## Credits
 
+Magnets is maintained by
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=magnets), Stuttgart, Germany.
 
-_Made by [b13](https://b13.com) with ♥_
-
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure long-term performance, reliability, and results in all our code.
-
-
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=magnets)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
