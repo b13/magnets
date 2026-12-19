@@ -2,6 +2,12 @@
 	"name": "b13/magnets",
 	"type": "typo3-cms-extension",
 	"description": "Magnets: TYPO3 Service Package revolving around having a good API to fetch the current Geo IP and its location of the user.",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=magnets",
+	"support": {
+		"docs": "https://github.com/b13/magnets#readme",
+		"source": "https://github.com/b13/magnets",
+		"issues": "https://github.com/b13/magnets/issues"
+	},
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"typo3/cms-core": "^12 || ^13 || ^14",
